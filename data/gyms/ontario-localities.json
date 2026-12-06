@@ -1,0 +1,2204 @@
+[
+ {
+  "province": "ON",
+  "municipality_code": "on-adelaide-metcalfe",
+  "name": "Adelaide Metcalfe",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-adjala-tosorontio",
+  "name": "Adjala-Tosorontio",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ajax",
+  "name": "Ajax",
+  "gym_count": 70
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-alfred-and-plantagenet",
+  "name": "Alfred and Plantagenet",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-alliston",
+  "name": "Alliston",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-almonte",
+  "name": "Almonte",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-alnwick-haldimand",
+  "name": "Alnwick/Haldimand",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-amaranth",
+  "name": "Amaranth",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-amherstburg",
+  "name": "Amherstburg",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ancaster",
+  "name": "Ancaster",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-arnprior",
+  "name": "Arnprior",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-arran-elderslie",
+  "name": "Arran-Elderslie",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ashfield-colborne-wawanosh",
+  "name": "Ashfield-Colborne-Wawanosh",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-asphodel-norwood",
+  "name": "Asphodel-Norwood",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-athens",
+  "name": "Athens",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-atikokan",
+  "name": "Atikokan",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-aurora",
+  "name": "Aurora",
+  "gym_count": 49
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-aylmer",
+  "name": "Aylmer",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bancroft",
+  "name": "Bancroft",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-barrie",
+  "name": "Barrie",
+  "gym_count": 135
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bath",
+  "name": "Bath",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-beamsville",
+  "name": "Beamsville",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-beeton",
+  "name": "Beeton",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-belle-river",
+  "name": "Belle River",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-belleville",
+  "name": "Belleville",
+  "gym_count": 49
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-black-river-matheson",
+  "name": "Black River-Matheson",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-blackburn-hamlet",
+  "name": "Blackburn Hamlet",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-blandford-blenheim",
+  "name": "Blandford-Blenheim",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-blind-river",
+  "name": "Blind River",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-blue-mountains",
+  "name": "Blue Mountains",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bluewater",
+  "name": "Bluewater",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bolton",
+  "name": "Bolton",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bonnechere-valley",
+  "name": "Bonnechere Valley",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bourget",
+  "name": "Bourget",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bowmanville",
+  "name": "Bowmanville",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bowmanville-ontario",
+  "name": "bowmanville Ontario",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bracebridge",
+  "name": "Bracebridge",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bradford",
+  "name": "Bradford",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-bradford-west-gwillimbury",
+  "name": "Bradford West Gwillimbury",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brampton",
+  "name": "Brampton",
+  "gym_count": 189
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brant",
+  "name": "Brant",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brantford",
+  "name": "Brantford",
+  "gym_count": 48
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brighton",
+  "name": "Brighton",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brock",
+  "name": "Brock",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brockton",
+  "name": "Brockton",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-brockville",
+  "name": "Brockville",
+  "gym_count": 24
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-burlington",
+  "name": "Burlington",
+  "gym_count": 156
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-caledon",
+  "name": "Caledon",
+  "gym_count": 31
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-callander",
+  "name": "Callander",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cambridge",
+  "name": "Cambridge",
+  "gym_count": 74
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-campbellford",
+  "name": "Campbellford",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-carleton-place",
+  "name": "Carleton Place",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-carlow-mayo",
+  "name": "Carlow/Mayo",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-carp",
+  "name": "Carp",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-casselman",
+  "name": "Casselman",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cavan-monaghan",
+  "name": "Cavan-Monaghan",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-central-elgin",
+  "name": "Central Elgin",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-central-frontenac",
+  "name": "Central Frontenac",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-central-huron",
+  "name": "Central Huron",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-central-ontario",
+  "name": "Central Ontario",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-centre-wellington",
+  "name": "Centre Wellington",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-champlain",
+  "name": "Champlain",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chapleau",
+  "name": "Chapleau",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chatham",
+  "name": "Chatham",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chatham-kent",
+  "name": "Chatham-Kent",
+  "gym_count": 49
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chatsworth",
+  "name": "Chatsworth",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chelmsford",
+  "name": "Chelmsford",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-chesterville",
+  "name": "Chesterville",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-clarence-rockland",
+  "name": "Clarence-Rockland",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-clarington",
+  "name": "Clarington",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-clearview",
+  "name": "Clearview",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cobalt",
+  "name": "Cobalt",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cobourg",
+  "name": "Cobourg",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cochrane",
+  "name": "Cochrane",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-collingwood",
+  "name": "Collingwood",
+  "gym_count": 39
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-concord",
+  "name": "Concord",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cornwall",
+  "name": "Cornwall",
+  "gym_count": 30
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-corunna",
+  "name": "Corunna",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-courtice",
+  "name": "Courtice",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-cramahe",
+  "name": "Cramahe",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-deep-river",
+  "name": "Deep River",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-deseronto",
+  "name": "Deseronto",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-douro-dummer",
+  "name": "Douro-Dummer",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-drumbo",
+  "name": "Drumbo",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-drummond-north-elmsley",
+  "name": "Drummond/North Elmsley",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-dryden",
+  "name": "Dryden",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-dundas",
+  "name": "Dundas",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-dutton-dunwich",
+  "name": "Dutton/Dunwich",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-dysart-dudley-harcourt-and-others",
+  "name": "Dysart, Dudley, Harcourt and Others",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-east-ferris",
+  "name": "East Ferris",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-east-gwillimbury",
+  "name": "East Gwillimbury",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-east-york",
+  "name": "East York",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-east-zorra-tavistock",
+  "name": "East Zorra-Tavistock",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-edwardsburgh-cardinal",
+  "name": "Edwardsburgh/Cardinal",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-elizabethtown-kitley",
+  "name": "Elizabethtown-Kitley",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-elliot-lake",
+  "name": "Elliot Lake",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-elmira",
+  "name": "Elmira",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-elora",
+  "name": "Elora",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-emo",
+  "name": "Emo",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-englehart",
+  "name": "Englehart",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-enorth-york",
+  "name": "ENorth York",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-erin",
+  "name": "Erin",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-espanola",
+  "name": "Espanola",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-essa",
+  "name": "Essa",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-essex",
+  "name": "Essex",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-etobicoke",
+  "name": "Etobicoke",
+  "gym_count": 20
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-exeter",
+  "name": "Exeter",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-fergus",
+  "name": "Fergus",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-fonthill",
+  "name": "Fonthill",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-fort-erie",
+  "name": "Fort Erie",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-fort-frances",
+  "name": "Fort Frances",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-french-river",
+  "name": "French River",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-front-of-yonge",
+  "name": "Front of Yonge",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-gananoque",
+  "name": "Gananoque",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-georgetown",
+  "name": "Georgetown",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-georgian-bluffs",
+  "name": "Georgian Bluffs",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-georgina",
+  "name": "Georgina",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-gilford",
+  "name": "Gilford",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-gloucester",
+  "name": "GLOUCESTER",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-goderich",
+  "name": "Goderich",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-gore-bay",
+  "name": "Gore Bay",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-grand-valley",
+  "name": "Grand Valley",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-gravenhurst",
+  "name": "Gravenhurst",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-greater-napanee",
+  "name": "Greater Napanee",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-greater-sudbury",
+  "name": "Greater Sudbury",
+  "gym_count": 72
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-grey-highlands",
+  "name": "Grey Highlands",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-grimsby",
+  "name": "Grimsby",
+  "gym_count": 22
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-guelph",
+  "name": "Guelph",
+  "gym_count": 114
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-guelph-eramosa",
+  "name": "Guelph/Eramosa",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-haldimand",
+  "name": "Haldimand",
+  "gym_count": 21
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-halton-hills",
+  "name": "Halton Hills",
+  "gym_count": 30
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hamilton",
+  "name": "Hamilton",
+  "gym_count": 271
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hamilton-twp",
+  "name": "Hamilton Twp",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hanover",
+  "name": "Hanover",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hartington",
+  "name": "Hartington",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hawkesbury",
+  "name": "Hawkesbury",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-hearst",
+  "name": "Hearst",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-huntsville",
+  "name": "Huntsville",
+  "gym_count": 20
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-huntsville-muskoka",
+  "name": "Huntsville-Muskoka",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-huron-east",
+  "name": "Huron East",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-huron-kinloss",
+  "name": "Huron-Kinloss",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ignace",
+  "name": "Ignace",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ingersoll",
+  "name": "Ingersoll",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-innisfil",
+  "name": "Innisfil",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-iroquois",
+  "name": "Iroquois",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kanata",
+  "name": "Kanata",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kapuskasing",
+  "name": "Kapuskasing",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kawartha-lakes",
+  "name": "Kawartha Lakes",
+  "gym_count": 38
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kemble",
+  "name": "Kemble",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kemptville",
+  "name": "Kemptville",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kenora",
+  "name": "Kenora",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-keswick",
+  "name": "Keswick",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kincardine",
+  "name": "Kincardine",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-king",
+  "name": "King",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-king-city",
+  "name": "King City",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kingston",
+  "name": "Kingston",
+  "gym_count": 115
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kingsville",
+  "name": "Kingsville",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kirkland-lake",
+  "name": "Kirkland Lake",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-kitchener",
+  "name": "Kitchener",
+  "gym_count": 143
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-komoka",
+  "name": "Komoka",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-la-salle",
+  "name": "La Salle",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lake-of-bays",
+  "name": "Lake of Bays",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lakefield",
+  "name": "Lakefield",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lakeshore",
+  "name": "Lakeshore",
+  "gym_count": 24
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lambton-shores",
+  "name": "Lambton Shores",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lasalle",
+  "name": "LaSalle",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-laurentian-hills",
+  "name": "Laurentian Hills",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-laurentian-valley",
+  "name": "Laurentian Valley",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-leamington",
+  "name": "Leamington",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-leeds-and-the-thousand-islands",
+  "name": "Leeds and the Thousand Islands",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lincoln",
+  "name": "Lincoln",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lindsay",
+  "name": "Lindsay",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lisle",
+  "name": "Lisle",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-listowel",
+  "name": "Listowel",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-little-britain",
+  "name": "Little Britain",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-little-current",
+  "name": "Little Current",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-london",
+  "name": "London",
+  "gym_count": 235
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-loyalist",
+  "name": "Loyalist",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lucan",
+  "name": "Lucan",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-lucan-biddulph",
+  "name": "Lucan Biddulph",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-madawaska-valley",
+  "name": "Madawaska Valley",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-madoc",
+  "name": "Madoc",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-malahide",
+  "name": "Malahide",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-manotick",
+  "name": "Manotick",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-maple",
+  "name": "Maple",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mapleton",
+  "name": "Mapleton",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-marathon",
+  "name": "Marathon",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-markham",
+  "name": "Markham",
+  "gym_count": 191
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-massey",
+  "name": "Massey",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mattawa",
+  "name": "Mattawa",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mcdougall",
+  "name": "McDougall",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mcnab-braeside",
+  "name": "McNab/Braeside",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-meaford",
+  "name": "Meaford",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-merrickville-wolford",
+  "name": "Merrickville-Wolford",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-middlesex-centre",
+  "name": "Middlesex Centre",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-midland",
+  "name": "Midland",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-milton",
+  "name": "Milton",
+  "gym_count": 72
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mindemoya",
+  "name": "Mindemoya",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-minden-hills",
+  "name": "Minden Hills",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-minto",
+  "name": "Minto",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mississauga",
+  "name": "Mississauga",
+  "gym_count": 369
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mississauga-ontario",
+  "name": "mississauga ontario",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mississippi-mills",
+  "name": "Mississippi Mills",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mono",
+  "name": "Mono",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-mount-forest",
+  "name": "Mount Forest",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-muskoka-lakes",
+  "name": "Muskoka Lakes",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-napanee",
+  "name": "Napanee",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-nepean",
+  "name": "Nepean",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-new-market",
+  "name": "New Market",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-new-tecumseth",
+  "name": "New Tecumseth",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-newcastle",
+  "name": "Newcastle",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-newmarket",
+  "name": "Newmarket",
+  "gym_count": 72
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-niagara-falls",
+  "name": "Niagara Falls",
+  "gym_count": 61
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-niagara-on-the-lake",
+  "name": "Niagara-on-the-Lake",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-norfolk",
+  "name": "Norfolk",
+  "gym_count": 23
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-bay",
+  "name": "North Bay",
+  "gym_count": 46
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-dumfries",
+  "name": "North Dumfries",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-dundas",
+  "name": "North Dundas",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-glengarry",
+  "name": "North Glengarry",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-grenville",
+  "name": "North Grenville",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-huron",
+  "name": "North Huron",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-kawartha",
+  "name": "North Kawartha",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-perth",
+  "name": "North Perth",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-north-york",
+  "name": "North York",
+  "gym_count": 35
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-northeastern-manitoulin-and-islands",
+  "name": "Northeastern Manitoulin and Islands",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-northern-bruce-peninsula",
+  "name": "Northern Bruce Peninsula",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-norwich",
+  "name": "Norwich",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-oakville",
+  "name": "Oakville",
+  "gym_count": 163
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-old-toronto",
+  "name": "Old Toronto",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-omemee",
+  "name": "Omemee",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-orangeville",
+  "name": "Orangeville",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-orillia",
+  "name": "Orillia",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-orleans",
+  "name": "Orleans",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-oro-medonte",
+  "name": "Oro-Medonte",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-oshawa",
+  "name": "Oshawa",
+  "gym_count": 74
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-otonabee-south-monaghan",
+  "name": "Otonabee-South Monaghan",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ottawa",
+  "name": "Ottawa",
+  "gym_count": 572
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ottawa-division",
+  "name": "Ottawa Division",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-owen-sound",
+  "name": "Owen Sound",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-parry-sound",
+  "name": "Parry Sound",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-pelham",
+  "name": "Pelham",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-pembroke",
+  "name": "Pembroke",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-penetanguishene",
+  "name": "Penetanguishene",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-perth",
+  "name": "Perth",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-perth-east",
+  "name": "Perth East",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-petawawa",
+  "name": "Petawawa",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-peterborough",
+  "name": "Peterborough",
+  "gym_count": 64
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-petrolia",
+  "name": "Petrolia",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-pickering",
+  "name": "Pickering",
+  "gym_count": 64
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-picton",
+  "name": "Picton",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-plympton-wyoming",
+  "name": "Plympton-Wyoming",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-point-edward",
+  "name": "Point Edward",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-port-carling",
+  "name": "Port Carling",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-port-colborne",
+  "name": "Port Colborne",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-port-hope",
+  "name": "Port Hope",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-port-perry",
+  "name": "Port Perry",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-powassan",
+  "name": "Powassan",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-prescott",
+  "name": "Prescott",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-prince-edward",
+  "name": "Prince Edward",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-puslinch",
+  "name": "Puslinch",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-quinte-west",
+  "name": "Quinte West",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-ramara",
+  "name": "Ramara",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-renfrew",
+  "name": "Renfrew",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-richmond",
+  "name": "Richmond",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-richmond-hill",
+  "name": "Richmond Hill",
+  "gym_count": 100
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-rideau-lakes",
+  "name": "Rideau Lakes",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-roblin",
+  "name": "Roblin",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-rockland",
+  "name": "Rockland",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-russell",
+  "name": "Russell",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sables-spanish-rivers",
+  "name": "Sables-Spanish Rivers",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saint-agatha",
+  "name": "St. Agatha",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saint-catharines",
+  "name": "St Catharines",
+  "gym_count": 81
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saint-clair",
+  "name": "St Clair",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saint-marys",
+  "name": "St Marys",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saint-thomas",
+  "name": "St Thomas",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sarnia",
+  "name": "Sarnia",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-saugeen-shores",
+  "name": "Saugeen Shores",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sault-ste-marie",
+  "name": "Sault Ste Marie",
+  "gym_count": 41
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-scarborough",
+  "name": "Scarborough",
+  "gym_count": 36
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-schomberg",
+  "name": "Schomberg",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-schreiber",
+  "name": "Schreiber",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-scugog",
+  "name": "Scugog",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-seaforth",
+  "name": "Seaforth",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-seguin",
+  "name": "Seguin",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-selwyn",
+  "name": "Selwyn",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-severn",
+  "name": "Severn",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-severn-bridge",
+  "name": "Severn Bridge",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-shelburne",
+  "name": "Shelburne",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-shuniah",
+  "name": "Shuniah",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-simcoe",
+  "name": "Simcoe",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-smiths-falls",
+  "name": "Smiths Falls",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-smooth-rock-falls",
+  "name": "Smooth Rock Falls",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-bruce",
+  "name": "South Bruce",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-bruce-peninsula",
+  "name": "South Bruce Peninsula",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-dundas",
+  "name": "South Dundas",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-frontenac",
+  "name": "South Frontenac",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-glengarry",
+  "name": "South Glengarry",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-huron",
+  "name": "South Huron",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-river",
+  "name": "South River",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-south-stormont",
+  "name": "South Stormont",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-southampton",
+  "name": "Southampton",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-southgate",
+  "name": "Southgate",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-southwest-middlesex",
+  "name": "Southwest Middlesex",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-southwestern-ontario",
+  "name": "Southwestern Ontario",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-southwold",
+  "name": "Southwold",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-springwater",
+  "name": "Springwater",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-st-catherines",
+  "name": "St.Catherines",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-st-charles",
+  "name": "St-Charles",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-stirling-rawdon",
+  "name": "Stirling-Rawdon",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-stittsville",
+  "name": "Stittsville",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-stoney-creek",
+  "name": "Stoney Creek",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-stouffville",
+  "name": "Stouffville",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-stratford",
+  "name": "Stratford",
+  "gym_count": 36
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-strathroy",
+  "name": "Strathroy",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-strathroy-caradoc",
+  "name": "Strathroy-Caradoc",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-strong",
+  "name": "Strong",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sudbury",
+  "name": "Sudbury",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sundridge",
+  "name": "Sundridge",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-sutton-west",
+  "name": "Sutton West",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tavistock",
+  "name": "Tavistock",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tay",
+  "name": "Tay",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tecumseh",
+  "name": "Tecumseh",
+  "gym_count": 19
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-temiskaming-shores",
+  "name": "Temiskaming Shores",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-terrace-bay",
+  "name": "Terrace Bay",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-thames-centre",
+  "name": "Thames Centre",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-the-nation",
+  "name": "The Nation",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-thornhill",
+  "name": "Thornhill",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-thornhill-vaughan",
+  "name": "Thornhill, Vaughan",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-thorold",
+  "name": "Thorold",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-thunder-bay",
+  "name": "Thunder Bay",
+  "gym_count": 72
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tillsonburg",
+  "name": "Tillsonburg",
+  "gym_count": 15
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-timmins",
+  "name": "Timmins",
+  "gym_count": 20
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tiny",
+  "name": "Tiny",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-toronto",
+  "name": "Toronto",
+  "gym_count": 1540
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-trent-hills",
+  "name": "Trent Hills",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-trent-lakes",
+  "name": "Trent Lakes",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tweed",
+  "name": "Tweed",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-tyendinaga",
+  "name": "Tyendinaga",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-unionville",
+  "name": "Unionville",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-uxbridge",
+  "name": "Uxbridge",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-vaughan",
+  "name": "Vaughan",
+  "gym_count": 212
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-vaughan-on",
+  "name": "Vaughan, ON",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wainfleet",
+  "name": "Wainfleet",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-walkerton",
+  "name": "Walkerton",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wallaceburg",
+  "name": "Wallaceburg",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wasaga-beach",
+  "name": "Wasaga Beach",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-waterdown",
+  "name": "Waterdown",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-waterloo",
+  "name": "Waterloo",
+  "gym_count": 80
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-welland",
+  "name": "Welland",
+  "gym_count": 27
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wellesley",
+  "name": "Wellesley",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wellington-north",
+  "name": "Wellington North",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-west-elgin",
+  "name": "West Elgin",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-west-grey",
+  "name": "West Grey",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-west-lincoln",
+  "name": "West Lincoln",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-west-nipissing",
+  "name": "West Nipissing",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-west-perth",
+  "name": "West Perth",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-westport",
+  "name": "Westport",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-whitby",
+  "name": "Whitby",
+  "gym_count": 87
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-whitchurch-stouffville",
+  "name": "Whitchurch-Stouffville",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-whitewater-region",
+  "name": "Whitewater Region",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-wilmot",
+  "name": "Wilmot",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-windsor",
+  "name": "Windsor",
+  "gym_count": 134
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-woodbridge",
+  "name": "Woodbridge",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-woodstock",
+  "name": "Woodstock",
+  "gym_count": 25
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-woolwich",
+  "name": "Woolwich",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-york",
+  "name": "York",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "on-zorra",
+  "name": "Zorra",
+  "gym_count": 1
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "release": "2026-11-18.0",
+ "records": 7989,
+ "needs_review_low_confidence": 826,
+ "by_facility_type": {
+  "gym": 4102,
+  "combat": 2212,
+  "studio": 1674,
+  "climbing": 1
+ },
+ "by_category": {
+  "gym": 4102,
+  "martial_arts_club": 2032,
+  "yoga_studio": 1107,
+  "pilates_studio": 418,
+  "boxing_class": 145,
+  "boot_camp": 91,
+  "cycling_class": 39,
+  "kickboxing_club": 18,
+  "boxing_gym": 14,
+  "tai_chi_studio": 13,
+  "cardio_class": 2,
+  "self_defense_class": 2,
+  "barre_class": 2,
+  "cycle_studio": 2,
+  "chinese_martial_arts_club": 1,
+  "rock_climbing_gym": 1
+ },
+ "top_localities": {
+  "Toronto": 1534,
+  "Ottawa": 572,
+  "Mississauga": 363,
+  "Hamilton": 271,
+  "London": 235,
+  "Vaughan": 210,
+  "Markham": 190,
+  "Brampton": 186,
+  "Oakville": 163,
+  "Burlington": 154,
+  "Kitchener": 143,
+  "Windsor": 134,
+  "Barrie": 133,
+  "Guelph": 114,
+  "Kingston": 114,
+  "Richmond Hill": 99,
+  "Whitby": 86,
+  "Waterloo": 80,
+  "Cambridge": 73,
+  "Oshawa": 73,
+  "Greater Sudbury": 72,
+  "Newmarket": 72,
+  "St Catharines": 72,
+  "Thunder Bay": 72,
+  "Milton": 71
+ },
+ "localities": 367,
+ "excluded": {
+  "missing_name_or_address": 143,
+  "outside_ontario": 303,
+  "permanently_closed": 1
+ }
+}
