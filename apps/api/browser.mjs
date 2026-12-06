@@ -49,7 +49,49 @@ function createEmailRegistration({url, apiKey, fetchAuth = fetch}) {
   };
 }
 
-function createBrowserHandler({origin, exchange, verify, chat, register, now = Date.now}) {
+function createPasswordRecovery({url, apiKey, fetchAuth = fetch}) {
+  const origin = httpOrigin(url);
+  const call = (path, body, token, method = 'POST') => fetchAuth(new URL(path, origin), {
+    method, redirect:'error', signal:AbortSignal.timeout(5000),
+    headers:{apikey:apiKey,'content-type':'application/json',...(token ? {authorization:`Bearer ${token}`} : {})},
+    body:JSON.stringify(body)
+  });
+  async function guarded(work) {
+    try { return await work(); }
+    catch (error) {
+      if (error instanceof HttpError) throw error;
+      throw new HttpError(503,'auth_unavailable');
+    }
+  }
+  return {
+    // Always answers the same way so the response never reveals whether an account exists.
+    request: email => guarded(async () => {
+      const response = await call('/auth/v1/recover', {email});
+      if (response.status === 429) throw new HttpError(429,'try_again_later');
+      if (!response.ok && ![400,404,422].includes(response.status)) throw new Error('Auth request failed');
+    }),
+    reset: (email, code, password) => guarded(async () => {
+      const verified = await call('/auth/v1/verify', {email,token:code,type:'recovery'});
+      if (verified.status === 429) throw new HttpError(429,'try_again_later');
+      if ([400,401,403,404,422].includes(verified.status)) throw new HttpError(422,'invalid_recovery');
+      if (!verified.ok) throw new Error('Auth request failed');
+      const {access_token:token} = await verified.json();
+      if (typeof token !== 'string' || token.length > 8000) throw new Error('Invalid Auth response');
+      const updated = await call('/auth/v1/user', {password}, token, 'PUT');
+      if (updated.status === 429) throw new HttpError(429,'try_again_later');
+      if (updated.status === 422) throw new HttpError(422,'weak_password');
+      if (!updated.ok) throw new Error('Auth request failed');
+      // Revoke every other session for this account; the recovery session itself is discarded here.
+      // The password has already changed, so a failure here is logged rather than reported as a failed reset.
+      try {
+        const revoked = await call('/auth/v1/logout?scope=global', {}, token);
+        if (!revoked.ok) console.error('Session revocation after password reset failed.');
+      } catch { console.error('Session revocation after password reset failed.'); }
+    })
+  };
+}
+
+function createBrowserHandler({origin, exchange, verify, chat, register, recovery, now = Date.now}) {
   const site = httpOrigin(origin);
   const secure = site.protocol === 'https:';
   const cookieName = secure ? '__Host-spotme' : 'spotme_local';
@@ -81,12 +123,34 @@ function createBrowserHandler({origin, exchange, verify, chat, register, now = D
       const signIn = request.method === 'POST' && path === '/browser/sign-in';
       const signOut = request.method === 'POST' && path === '/browser/sign-out';
       const registration = request.method === 'POST' && (path === '/browser/sign-up' || path === '/browser/confirm-email');
+      const recovering = request.method === 'POST' && (path === '/browser/forgot-password' || path === '/browser/reset-password');
       const api = path.startsWith('/v1/');
-      if (request.method === 'GET' && path === '/browser/options') return json({registration:Boolean(register)});
+      if (request.method === 'GET' && path === '/browser/options') return json({registration:Boolean(register),recovery:Boolean(recovery)});
       if (api && request.headers.has('authorization')) return chat(request);
-      if (!signIn && !signOut && !api && !registration) return json({error:'not_found'},404);
+      if (!signIn && !signOut && !api && !registration && !recovering) return json({error:'not_found'},404);
       if (!['GET','HEAD'].includes(request.method)) requireSameOrigin(request);
       const id = cookieId(request);
+      if (recovering) {
+        if (!recovery) return json({error:'not_found'},404);
+        limitSignIn();
+        const input = await readJson(request);
+        const resetting = path === '/browser/reset-password';
+        const fields = resetting ? ['email','code','password'] : ['email'];
+        const email = typeof input?.email === 'string' ? input.email.trim() : '';
+        const {code, password} = input ?? {};
+        if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+            Object.keys(input ?? {}).some(key=>!fields.includes(key)) ||
+            (resetting && (typeof code !== 'string' || !/^\d{6}$/.test(code) || typeof password !== 'string' ||
+              password.length < 12 || Buffer.byteLength(password) > 72))) throw new HttpError(422,'invalid_recovery');
+        if (resetting) {
+          await recovery.reset(email,code,password);
+          // Drop this browser's session too, so the member signs in again with the new password.
+          sessions.delete(id);
+          return setCookie(json(null,204));
+        }
+        await recovery.request(email);
+        return json(null,204);
+      }
       if (registration) {
         if (!register) return json({error:'not_found'},404);
         limitSignIn();
@@ -142,4 +206,4 @@ function createBrowserHandler({origin, exchange, verify, chat, register, now = D
   };
 }
 
-export {createBrowserHandler, createPasswordExchange, createEmailRegistration};
+export {createBrowserHandler, createPasswordExchange, createEmailRegistration, createPasswordRecovery};

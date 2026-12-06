@@ -35,6 +35,22 @@
           </form>
         </details>
       </div>
+      <div id="recovery" hidden>
+        <details id="forgot-panel"><summary>Forgot your password?</summary>
+          <form id="forgot-form" method="post" action="/browser/forgot-password">
+            <label>Email <input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+            <button class="primary">Send reset code</button>
+          </form>
+        </details>
+        <details id="reset-panel"><summary>Reset your password</summary>
+          <form id="reset-form" method="post" action="/browser/reset-password">
+            <label>Email <input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+            <label>Six-digit code <input name="code" inputmode="numeric" autocomplete="one-time-code" required pattern="[0-9]{6}" maxlength="6"></label>
+            <label>New password <input name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="72"></label>
+            <button class="primary">Set new password</button>
+          </form>
+        </details>
+      </div>
     </section>
     <div id="workspace" class="workspace" hidden>
       <nav class="panel member-nav" aria-label="Member pages"><button id="tab-discover">Discover</button><button id="tab-profile">My profile</button><button id="tab-matches">Matches</button><button id="tab-premium">Premium</button></nav>
