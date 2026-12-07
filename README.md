@@ -23,6 +23,7 @@ Give the next implementation agent [the master prompt](docs/00-ai-builder-prompt
 5. [Gym data acquisition and directory operations](docs/04-gym-directory.md)
 6. [Ontario launch, market research, app stores, and SEO](docs/05-market-launch-seo.md)
 7. [Implementation milestones and acceptance tests](docs/06-delivery-plan.md)
+8. [Launch readiness checklist: what is done and what remains](docs/08-launch-readiness.md)
 
 **Launch geography requested by the founder:** Greater Toronto Area, Kitchener–Waterloo area, Golden Horseshoe, Barrie, and nearby Ontario communities. Support this directory footprint while opening dating discovery in measured local cohorts. Do not interpret overlapping regions as separate copies of the same gym.
 

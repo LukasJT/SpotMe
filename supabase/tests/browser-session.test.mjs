@@ -79,7 +79,7 @@ test('signup and email confirmation are origin-checked and never return provider
   const handler=createBrowserHandler({origin:site,register});
   const post=(path,data,origin=site)=>handler(new Request(site+path,{method:'POST',
     headers:{origin,'content-type':'application/json'},body:JSON.stringify(data)}));
-  assert.deepEqual(await (await handler(new Request(site+'/browser/options'))).json(),{registration:true});
+  assert.deepEqual(await (await handler(new Request(site+'/browser/options'))).json(),{registration:true,recovery:false});
   const payload={email:'new@example.test',password:'a test password'};
   assert.equal((await post('/browser/sign-up',payload,'https://elsewhere.example')).status,403);
   assert.equal((await post('/browser/sign-up',{...payload,password:'too short'})).status,422);
@@ -97,5 +97,67 @@ test('signup and email confirmation are origin-checked and never return provider
   assert.equal(await confirmed.text(),'');
   assert.equal(confirmed.headers.has('set-cookie'),false);
   const disabled=createBrowserHandler({origin:site});
-  assert.deepEqual(await (await disabled(new Request(site+'/browser/options'))).json(),{registration:false});
+  assert.deepEqual(await (await disabled(new Request(site+'/browser/options'))).json(),{registration:false,recovery:false});
+});
+
+test('password recovery is uniform, verifies the code, changes the password, and revokes sessions',async()=>{
+  const {createPasswordRecovery}=await import('../../apps/api/browser.mjs');
+  const calls=[];
+  let password='old password!!';
+  const recovery=createPasswordRecovery({url:'https://project.example',apiKey:'sample-key',fetchAuth:async (url,init)=>{
+    const data=JSON.parse(init.body);
+    calls.push([init.method,url.pathname+url.search,data,init.headers.authorization]);
+    assert.equal(init.headers.apikey,'sample-key');
+    assert.equal(init.redirect,'error');
+    if (url.pathname==='/auth/v1/recover') return data.email.startsWith('unknown') ? new Response(null,{status:404}) : Response.json({});
+    if (url.pathname==='/auth/v1/verify') {
+      assert.equal(data.type,'recovery');
+      return data.token==='654321' ? Response.json({access_token:'recovery.access.token',refresh_token:'private-refresh'}) : new Response(null,{status:403});
+    }
+    if (url.pathname==='/auth/v1/user') {
+      assert.equal(init.headers.authorization,'Bearer recovery.access.token');
+      if (data.password.includes('weak')) return new Response(null,{status:422});
+      password=data.password;
+      return Response.json({id:'member'});
+    }
+    if (url.pathname==='/auth/v1/logout') return new Response(null,{status:204});
+    return new Response(null,{status:500});
+  }});
+  const handler=createBrowserHandler({origin:site,recovery});
+  const post=(path,data,origin=site)=>handler(new Request(site+path,{method:'POST',
+    headers:{origin,'content-type':'application/json'},body:JSON.stringify(data)}));
+  assert.deepEqual(await (await handler(new Request(site+'/browser/options'))).json(),{registration:false,recovery:true});
+
+  assert.equal((await post('/browser/forgot-password',{email:'member@example.test'},'https://elsewhere.example')).status,403);
+  assert.equal((await post('/browser/forgot-password',{email:'not-an-email'})).status,422);
+  assert.equal((await post('/browser/forgot-password',{email:'member@example.test',extra:true})).status,422);
+  assert.equal(calls.length,0);
+  for (const email of ['member@example.test','unknown@example.test']) {
+    const response=await post('/browser/forgot-password',{email});
+    assert.equal(response.status,204);
+    assert.equal(await response.text(),'');
+  }
+
+  const reset={email:'member@example.test',code:'654321',password:'a new passphrase'};
+  assert.equal((await post('/browser/reset-password',{...reset,password:'short'})).status,422);
+  assert.equal((await post('/browser/reset-password',{...reset,code:'12345'})).status,422);
+  calls.length=0;
+  assert.equal((await post('/browser/reset-password',{...reset,code:'000000'})).status,422);
+  assert.equal(calls.length,1);
+  assert.equal(password,'old password!!');
+  const weak=await post('/browser/reset-password',{...reset,password:'weak weak weak'});
+  assert.deepEqual([weak.status,(await weak.json()).error],[422,'weak_password']);
+  calls.length=0;
+  const done=await post('/browser/reset-password',reset);
+  assert.equal(done.status,204);
+  assert.equal(await done.text(),'');
+  assert.match(done.headers.get('set-cookie'),/Max-Age=0/);
+  assert.equal(password,'a new passphrase');
+  assert.deepEqual(calls.map(([method,path])=>[method,path]),
+    [['POST','/auth/v1/verify'],['PUT','/auth/v1/user'],['POST','/auth/v1/logout?scope=global']]);
+  assert.equal(calls.at(-1)[3],'Bearer recovery.access.token');
+
+  const disabled=createBrowserHandler({origin:site});
+  assert.equal((await disabled(new Request(site+'/browser/forgot-password',{method:'POST',
+    headers:{origin:site,'content-type':'application/json'},body:JSON.stringify({email:'member@example.test'})}))).status,404);
 });

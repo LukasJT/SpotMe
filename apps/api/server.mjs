@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {Readable} from 'node:stream';
 import pg from 'pg';
 import {createChatHandler, createSupabaseVerifier} from './chat.mjs';
-import {createBrowserHandler, createPasswordExchange, createEmailRegistration} from './browser.mjs';
+import {createBrowserHandler, createPasswordExchange, createEmailRegistration, createPasswordRecovery} from './browser.mjs';
 
 const {SPOTME_DATABASE_URL, SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY} = process.env;
 const port = Number(process.env.PORT ?? 3080);
@@ -69,7 +69,8 @@ if (process.env.SPOTME_STRIPE_SECRET_KEY || process.env.SPOTME_PLAY_ENABLED === 
 const chat = createChatHandler({verify, db, appleBilling,stripeBilling,playBilling});
 const handle = createBrowserHandler({origin,
   exchange:createPasswordExchange({url:SUPABASE_URL,apiKey:SUPABASE_PUBLISHABLE_KEY}), verify, chat,
-  register:process.env.SPOTME_SIGNUP_ENABLED === 'true' ? createEmailRegistration({url:SUPABASE_URL,apiKey:SUPABASE_PUBLISHABLE_KEY}) : undefined});
+  register:process.env.SPOTME_SIGNUP_ENABLED === 'true' ? createEmailRegistration({url:SUPABASE_URL,apiKey:SUPABASE_PUBLISHABLE_KEY}) : undefined,
+  recovery:process.env.SPOTME_RECOVERY_ENABLED === 'true' ? createPasswordRecovery({url:SUPABASE_URL,apiKey:SUPABASE_PUBLISHABLE_KEY}) : undefined});
 const assets = new Map(await Promise.all([
   ['/', 'index.html', 'text/html; charset=utf-8'],
   ['/app.css', 'app.css', 'text/css; charset=utf-8'],

@@ -66,6 +66,8 @@ function showAuth(message = '') {
   editor.reset();
   $('register-form').reset();
   $('confirm-email-form').reset();
+  $('forgot-form').reset();
+  $('reset-form').reset();
   $('suggest-gym').reset();
   for(const id of ['selected-gyms','gym-results','live-card','profile-state']) $(id).replaceChildren();
   $('member-profile').hidden=true;
@@ -211,6 +213,40 @@ for (const [id,path] of [['register-form','sign-up'],['confirm-email-form','conf
       status(message,true);
     } finally {
       if (path==='sign-up') form.elements.password.value='';
+      button.disabled=false;
+    }
+  });
+}
+
+for (const [id,path] of [['forgot-form','forgot-password'],['reset-form','reset-password']]) {
+  const form=$(id);
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();
+    const button=form.querySelector('button');
+    if (button.disabled) return;
+    const data=Object.fromEntries(new FormData(form));
+    button.disabled=true;
+    try {
+      await api('/browser/'+path,{method:'POST',data});
+      form.reset();
+      if (path==='forgot-password') {
+        $('forgot-panel').open=false;
+        $('reset-panel').open=true;
+        $('reset-form').elements.email.value=data.email;
+        $('reset-form').elements.code.focus();
+        status('If this address has an account, check your inbox for a reset code.');
+      } else {
+        $('reset-panel').open=false;
+        signIn.elements.email.value=data.email;
+        signIn.elements.password.focus();
+        status('Password updated. Other devices have been signed out. Sign in with your new password.');
+      }
+    } catch (error) {
+      const message=error.status===422 ? (error.code==='weak_password' ? 'Choose a stronger password of at least 12 characters.' :
+        path==='forgot-password' ? 'Check your email address.' : 'That code could not be verified, or the password does not meet the requirements.') : error.message;
+      status(message,true);
+    } finally {
+      if (path==='reset-password') form.elements.password.value='';
       button.disabled=false;
     }
   });
@@ -750,5 +786,5 @@ $('premium-directory').onsubmit=event=>{event.preventDefault();void premiumGyms(
 $('premium-more-gyms').onclick=()=>premiumGyms(true);
 $('premium-filter').onsubmit=event=>{event.preventDefault();void premiumCards();};
 $('premium-more-cards').onclick=()=>premiumCards(true);
-void api('/browser/options').then(options=>{$('registration').hidden=!options.registration;}).catch(()=>{});
+void api('/browser/options').then(options=>{$('registration').hidden=!options.registration;$('recovery').hidden=!options.recovery;}).catch(()=>{});
 void loadMatches();

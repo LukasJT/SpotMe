@@ -1,0 +1,1969 @@
+[
+ {
+  "province": "ON",
+  "municipality_code": "58757bc2-acb8-4996-bfb7-e45a0e5b636e",
+  "name": "Adelaide Metcalfe",
+  "county": "Middlesex County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "156a81d4-9e59-494d-ac5c-dec7be969b56",
+  "name": "Adjala–Tosorontio",
+  "county": "Simcoe County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4a6b243a-01da-4d48-b376-e8d3ef115a4e",
+  "name": "Ajax",
+  "county": "Durham Region",
+  "gym_count": 71
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cf43efb4-34de-49f0-8752-b98b35bef81e",
+  "name": "Alberton",
+  "county": "Rainy River District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d14479a7-6682-44a1-8ccc-29e626a34769",
+  "name": "Alfred and Plantagenet",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ebb796d1-255c-4ebc-bd60-18f3644cbe2b",
+  "name": "Algoma District",
+  "county": "Algoma District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9e26fecc-228a-4fe9-9167-a558b782edbf",
+  "name": "Alnwick/Haldimand",
+  "county": "Northumberland County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "dd8f2527-0985-4b0c-a6c3-a5da19c0d63c",
+  "name": "Amaranth",
+  "county": "Dufferin County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4cc08f49-ba04-427b-b0c3-c157e70d2680",
+  "name": "Amherstburg",
+  "county": "Essex County",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "851730e5-a8d8-4ad2-aa25-e28963ed35e2",
+  "name": "Arnprior",
+  "county": "Renfrew County",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cdfbdca1-c4f9-4e24-8f80-b6729f11c9ef",
+  "name": "Arran–Elderslie",
+  "county": "Bruce County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9c884608-3817-44cc-99be-c0c91b6baf67",
+  "name": "Ashfield–Colborne–Wawanosh",
+  "county": "Huron County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "baad236c-ff4e-43ef-a4e5-158052e67173",
+  "name": "Asphodel-Norwood",
+  "county": "Peterborough County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "615273eb-d91b-4269-a35f-2fc705911fd2",
+  "name": "Athens",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1347a74f-5c02-4219-8983-526b856771e0",
+  "name": "Atikokan",
+  "county": "Rainy River District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "5b33db1c-0159-4029-afc4-fafabc0c4b14",
+  "name": "Aurora",
+  "county": "York Region",
+  "gym_count": 51
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c13dbb8f-5a8e-411d-b08d-ba85532e8e14",
+  "name": "Aylmer",
+  "county": "Elgin County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "dea198e5-2e34-44d7-8c12-e23613d4247b",
+  "name": "Bancroft",
+  "county": "Hastings County",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4587145a-dd87-4b50-b2bb-150b8c389a26",
+  "name": "Barrie",
+  "county": "Barrie",
+  "gym_count": 138
+ },
+ {
+  "province": "ON",
+  "municipality_code": "852783e5-10f6-43bd-bd22-f6877c2f1a31",
+  "name": "Belleville",
+  "county": "Belleville",
+  "gym_count": 53
+ },
+ {
+  "province": "ON",
+  "municipality_code": "eabb4fb3-6149-4ac6-8edf-d0890e447588",
+  "name": "Black River-Matheson",
+  "county": "Cochrane District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "16cb1224-fc48-4ca6-b790-fc19a77fbe1f",
+  "name": "Blandford-Blenheim",
+  "county": "Oxford County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "be769261-72b2-4a5b-915d-5b8230f9f438",
+  "name": "Blind River",
+  "county": "Algoma District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "5daf91a0-8053-4ee3-92e5-75670d2fd8aa",
+  "name": "Bluewater",
+  "county": "Huron County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "deed7d46-836e-4979-93a3-be018fc3d8bd",
+  "name": "Bonnechere Valley",
+  "county": "Renfrew County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "faa5fded-7661-4efc-a322-3440193a185b",
+  "name": "Bradford West Gwillimbury",
+  "county": "Simcoe County",
+  "gym_count": 25
+ },
+ {
+  "province": "ON",
+  "municipality_code": "369fd055-2cf5-495f-8930-be09c6ba02fa",
+  "name": "Brampton",
+  "county": "Peel Region",
+  "gym_count": 192
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6277bcd3-6bcd-4724-bd2a-2c62d136e52d",
+  "name": "Brant County",
+  "county": "Brant County",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b8b64eb7-12fd-467b-9cbe-604dd7b66927",
+  "name": "Brantford",
+  "county": "Brantford",
+  "gym_count": 50
+ },
+ {
+  "province": "ON",
+  "municipality_code": "945ae2cf-0550-48b9-945e-1a2a85fc983d",
+  "name": "Brighton",
+  "county": "Northumberland County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "38492bdc-f09d-46d0-88c5-c498ac9f75d5",
+  "name": "Brock",
+  "county": "Durham Region",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2e7c4296-bfaf-45ea-8ae6-0d788fa0c613",
+  "name": "Brockton",
+  "county": "Bruce County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d4c42465-c25f-4520-a6a2-4a378127f90e",
+  "name": "Brockville",
+  "county": "Brockville",
+  "gym_count": 23
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cb3a4d6d-295a-4dcc-aa1b-478019e82926",
+  "name": "Burlington",
+  "county": "Halton Region",
+  "gym_count": 160
+ },
+ {
+  "province": "ON",
+  "municipality_code": "93604b0a-6bba-404d-ac10-0268776a9eb4",
+  "name": "Caledon",
+  "county": "Peel Region",
+  "gym_count": 37
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c459cf3a-6c5b-4900-96d1-067b18ac40b9",
+  "name": "Callander",
+  "county": "Parry Sound District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cf38b2d5-bb27-465e-8595-1cce7969dec6",
+  "name": "Cambridge",
+  "county": "Region of Waterloo",
+  "gym_count": 80
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4b353240-05c1-4600-91f5-503c898ac3fc",
+  "name": "Carleton Place",
+  "county": "Lanark County",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e7efe030-aba4-4356-b8ec-91aa2a02b404",
+  "name": "Carlow/Mayo",
+  "county": "Hastings County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "94bce08f-d635-413e-8a96-047b2e6e045d",
+  "name": "Cavan-Monaghan",
+  "county": "Peterborough County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "64cba4b4-55ed-480f-b814-679e46445758",
+  "name": "Central Elgin",
+  "county": "Elgin County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9ddab12b-85bc-485f-bd4c-dd02cfa6e6c6",
+  "name": "Central Frontenac",
+  "county": "Frontenac County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c0c3ef9b-9649-4d95-a698-42e97a598250",
+  "name": "Central Huron",
+  "county": "Huron County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3dbd4be3-f0d1-47e7-a349-510cc154d475",
+  "name": "Central Manitoulin",
+  "county": "Manitoulin District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "331bb6eb-78d6-46e2-aec0-9a8f8ab1e2b6",
+  "name": "Centre Hastings",
+  "county": "Hastings County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "5ed8cda1-c480-49cd-9a79-8450a7e07c8e",
+  "name": "Centre Wellington",
+  "county": "Wellington County",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ee18db24-dd58-4822-b003-15de10af8485",
+  "name": "Champlain",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9cbf23ad-d7b3-4a99-b207-2893b6ac8d2a",
+  "name": "Chapleau",
+  "county": "Sudbury District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c21130cc-9b94-407d-b036-04f4d9572cd6",
+  "name": "Chatham-Kent",
+  "county": "Chatham-Kent",
+  "gym_count": 62
+ },
+ {
+  "province": "ON",
+  "municipality_code": "622eda63-0dec-4ad2-a768-c8a80bb5fd77",
+  "name": "Chatsworth",
+  "county": "Grey County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0e0ab8f3-d6be-4851-bc8b-e7012d40c4b8",
+  "name": "Clarence-Rockland",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e1df883b-bc3b-4b59-b353-71c1e946e727",
+  "name": "Clarington",
+  "county": "Durham Region",
+  "gym_count": 40
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8d180850-9685-4851-a041-86dbcf7e3db1",
+  "name": "Clearview",
+  "county": "Simcoe County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6b0e6b3d-8eaa-4d23-8713-38704f43a986",
+  "name": "Cobalt",
+  "county": "Timiskaming District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "27761487-6c4d-4f02-9b2b-42abe46b2bde",
+  "name": "Cobourg",
+  "county": "Northumberland County",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3b4cbd06-6057-4f66-9feb-8ae8a26ad3f2",
+  "name": "Cochrane",
+  "county": "Cochrane District",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f4b5f9a4-fad1-4989-9198-d5f6ce31923b",
+  "name": "Collingwood",
+  "county": "Simcoe County",
+  "gym_count": 41
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a1fb5b95-3d8d-4e16-be28-821863914e51",
+  "name": "Cornwall",
+  "county": "Cornwall",
+  "gym_count": 30
+ },
+ {
+  "province": "ON",
+  "municipality_code": "69357ac5-06f3-4609-a47a-d1679d3167bb",
+  "name": "Cramahe",
+  "county": "Northumberland County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "66d5db9b-ff7c-47e1-8b0b-26c8e2dbf1de",
+  "name": "Deep River",
+  "county": "Renfrew County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a50beb62-12a3-4769-92fa-d4ede8ab1e91",
+  "name": "Deseronto",
+  "county": "Hastings County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d320fd1b-6420-4984-a363-0de60049c3c8",
+  "name": "District Municipality of Muskoka",
+  "county": "Muskoka District",
+  "gym_count": 55
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1dcb8801-6fa4-4ee5-9df2-6b4eeac62555",
+  "name": "Douro-Dummer",
+  "county": "Peterborough County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "33e9bf04-b969-45e4-b6a5-f67ce8bbf288",
+  "name": "Drummond-North Elmsley",
+  "county": "Lanark County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e0998e40-9c43-439b-ac1f-8b8151dbb131",
+  "name": "Dryden",
+  "county": "Kenora District",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0442881f-aa14-42c4-8ebb-db1499a313fe",
+  "name": "Dutton/Dunwich",
+  "county": "Elgin County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "28dc3703-3dfa-47cc-bb83-aadd5d7503b8",
+  "name": "Dysart et al",
+  "county": "Haliburton County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "20950b63-b89c-47a8-a7fa-f8ef5c7bac6c",
+  "name": "East Ferris",
+  "county": "Nipissing District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "421ddc6a-c253-4841-99e3-8682892f7e64",
+  "name": "East Gwillimbury",
+  "county": "York Region",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "81a2af33-2157-4137-b643-9e555c070fc6",
+  "name": "East Hawkesbury",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d7432600-8bd3-4d64-9f69-c348c055a40e",
+  "name": "East Zorra-Tavistock",
+  "county": "Oxford County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "09ed284b-0f0e-4abb-ab6f-1637549dd4dd",
+  "name": "Edwardsburgh/Cardinal",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6749d8da-f287-4a98-9812-0f19af794af3",
+  "name": "Elizabethtown-Kitley",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2a1d6f23-91b2-4a89-b2b6-3755a737b338",
+  "name": "Elliot Lake",
+  "county": "Algoma District",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1d6cf473-15c8-433d-bd57-9b6906343e0b",
+  "name": "Emo",
+  "county": "Rainy River District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a13c9891-f075-412d-8576-90959c109da3",
+  "name": "Englehart",
+  "county": "Timiskaming District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6d67d127-2574-4c27-a2ab-8d9ac6ea1f87",
+  "name": "Erin",
+  "county": "Wellington County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d5fcff3e-bb94-4a4b-8981-ca4d986121a3",
+  "name": "Espanola",
+  "county": "Sudbury District",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "28e60f30-59dd-474b-92e9-7e0d92a72bad",
+  "name": "Essa",
+  "county": "Simcoe County",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cd0e52ad-3b3b-4029-a625-3a2b553e53c5",
+  "name": "Fort Erie",
+  "county": "Niagara Region",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "19ccf1a1-78a2-4d5e-9149-d2a9af096b46",
+  "name": "Fort Frances",
+  "county": "Rainy River District",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f5b4eb44-1a0e-4d4f-aff3-c26cbb608309",
+  "name": "French River",
+  "county": "Sudbury District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3b67c2f1-4bf0-497e-b52b-927a9b624050",
+  "name": "Front of Yonge",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "868628aa-6b27-479b-8e51-5d50b122f0e5",
+  "name": "Gananoque",
+  "county": "Gananoque",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "35427309-a4a1-42d6-b7ce-d5ad2cf63b2b",
+  "name": "Georgian Bluffs",
+  "county": "Grey County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "10e90ff5-b74b-4857-8290-90dcc151591c",
+  "name": "Georgina",
+  "county": "York Region",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0d31a6c4-1bb7-4063-a5a8-f854f0c63b0c",
+  "name": "Goderich",
+  "county": "Huron County",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8a1363a7-96b3-4b97-a1d9-659316750bea",
+  "name": "Gore Bay",
+  "county": "Manitoulin District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "84299e6d-fa97-489f-8767-a7098948befc",
+  "name": "Grand Valley",
+  "county": "Dufferin County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e5889973-8e46-41c8-870d-28912c068138",
+  "name": "Greater Napanee",
+  "county": "Lennox and Addington County",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "bb197559-d3c1-493f-9676-be0881cb7980",
+  "name": "Greater Sudbury",
+  "county": "Sudbury District",
+  "gym_count": 87
+ },
+ {
+  "province": "ON",
+  "municipality_code": "64883c4d-aa92-4dee-84fa-e6fd16720d2a",
+  "name": "Greenstone",
+  "county": "Thunder Bay District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c6fe6e7c-18f1-4cb2-90f3-f93f6fcbbda9",
+  "name": "Grey Highlands",
+  "county": "Grey County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ed2e31f4-8000-4ea8-9a27-5e17a99a2354",
+  "name": "Grimsby",
+  "county": "Niagara Region",
+  "gym_count": 22
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0e48fac2-0a18-40ee-848c-cea836ede8a0",
+  "name": "Guelph",
+  "county": "Guelph",
+  "gym_count": 116
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b9384a0c-df2e-448d-bc28-aff3a2d3f26a",
+  "name": "Guelph/Eramosa",
+  "county": "Wellington County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "27f3dd5f-ac23-4949-bd9e-8486363f7e19",
+  "name": "Haldimand County",
+  "county": "Haldimand County",
+  "gym_count": 22
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d88f39f1-5fad-4865-a0bb-5ad4b3155016",
+  "name": "Halton Hills",
+  "county": "Halton Region",
+  "gym_count": 39
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a37c4a75-3e94-4738-a70f-3ac5de8f8e63",
+  "name": "Hamilton",
+  "county": "Hamilton",
+  "gym_count": 297
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1857dc5a-b9dc-4e1b-b5a2-473275e38ac6",
+  "name": "Hamilton",
+  "county": "Northumberland County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "13071726-85e1-4c2a-8fc6-3ab812c67225",
+  "name": "Hanover",
+  "county": "Grey County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3125a7ea-ceb4-4b58-a586-ae1406ac0f55",
+  "name": "Hastings County",
+  "county": "Hastings County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8e45a198-40c0-4fb9-8e66-300d6da3c9ad",
+  "name": "Havelock-Belmont-Methuen",
+  "county": "Peterborough County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b5f74465-f530-4498-a466-d571a27c7800",
+  "name": "Hawkesbury",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "5daa5d3a-b87f-4e97-9a58-6d6d98b790a7",
+  "name": "Hearst",
+  "county": "Cochrane District",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "674ffd50-3f1d-4d11-a98a-ec9ca8b65b1c",
+  "name": "Huron East",
+  "county": "Huron County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "76c2baaa-9aa7-4b01-b8b9-8b8af29c71d9",
+  "name": "Huron-Kinloss",
+  "county": "Bruce County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "345b03f5-eade-43d4-8f3d-2b1b569a7e9d",
+  "name": "Ignace",
+  "county": "Kenora District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3e1eed5c-9884-46ba-8edf-12203d6d8d54",
+  "name": "Ingersoll",
+  "county": "Oxford County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ccd18cbd-24c1-4956-a4fe-e204652cf0e6",
+  "name": "Innisfil",
+  "county": "Simcoe County",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ac29fdda-2621-4ec8-aaf9-f5a0132f6cb6",
+  "name": "Kapuskasing",
+  "county": "Cochrane District",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3beb07b5-040e-42cb-91d9-84fa1da16d91",
+  "name": "Kawartha Lakes",
+  "county": "Kawartha Lakes",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "37fa0c5d-cea3-4b29-a42d-f6b8af0887c2",
+  "name": "Kenora",
+  "county": "Kenora District",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "153c80c8-4e05-4d37-b26d-e96a73abe04c",
+  "name": "Kincardine",
+  "county": "Bruce County",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1cf5781b-8bcc-4a38-923b-2dd5ab920bed",
+  "name": "King",
+  "county": "York Region",
+  "gym_count": 15
+ },
+ {
+  "province": "ON",
+  "municipality_code": "60eac7ce-a562-45f7-bae9-e54f8b6a1ed6",
+  "name": "Kingston",
+  "county": "Kingston",
+  "gym_count": 120
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b6678b70-b98a-482d-8cd7-67ad0f71648e",
+  "name": "Kingsville",
+  "county": "Essex County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8637aafd-2a47-4afa-a19a-d15dc1a8f135",
+  "name": "Kirkland Lake",
+  "county": "Timiskaming District",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "16e09897-a972-462e-8db7-2c600a3a6b52",
+  "name": "Kitchener",
+  "county": "Region of Waterloo",
+  "gym_count": 151
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c2cba59a-c0b7-40a2-a4b8-91127a063641",
+  "name": "Lakeshore",
+  "county": "Essex County",
+  "gym_count": 27
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c9011cd5-7273-488e-884f-9aa89bee6594",
+  "name": "Lambton Shores",
+  "county": "Lambton County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "66994747-a4f0-4d1f-883a-9eab50a96596",
+  "name": "Lanark Highlands",
+  "county": "Lanark County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e2682d63-910f-420d-95c4-fd55b283bd2f",
+  "name": "Lasalle",
+  "county": "Essex County",
+  "gym_count": 20
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d7053dbb-4e9a-4f75-ba17-8b84d4f92c9f",
+  "name": "Laurentian Hills",
+  "county": "Renfrew County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "310a1d6f-ec6c-47f3-b321-5ee8b89c9048",
+  "name": "Laurentian Valley",
+  "county": "Renfrew County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "10a9c54d-266f-4026-9fae-0e6143c563cb",
+  "name": "Leamington",
+  "county": "Essex County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8349ccb7-379c-4285-9ccc-65ba6449af1c",
+  "name": "Leeds and the Thousand Islands",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "35bca1ef-367e-4a1e-9162-8a585755ab08",
+  "name": "Lincoln",
+  "county": "Niagara Region",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "75f4fb4f-2e4b-4843-9f94-0617370ba658",
+  "name": "London",
+  "county": "London",
+  "gym_count": 250
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4111e1d9-2247-4e2e-a54a-9397c70e8999",
+  "name": "Loyalist",
+  "county": "Lennox and Addington County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b839d92e-abee-4874-924b-32ff223ed9f6",
+  "name": "Lucan Biddulph",
+  "county": "Middlesex County",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "da5ecbd0-1b4d-4868-bc59-3465cfbf8913",
+  "name": "Madawaska Valley",
+  "county": "Renfrew County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "da2dbf87-6d8d-43c8-b5ce-636ed03dc1aa",
+  "name": "Malahide",
+  "county": "Elgin County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "586f99f2-481d-4173-ae7b-171b2678aa38",
+  "name": "Manitoulin District",
+  "county": "Manitoulin District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e83ac50a-7279-4100-9e6f-d093770adc6c",
+  "name": "Mapleton",
+  "county": "Wellington County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "21a12366-7fbf-4807-9d14-092fb35abf9d",
+  "name": "Marathon",
+  "county": "Thunder Bay District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3cba0052-39a2-439e-81ba-dd50620e5a1e",
+  "name": "Markham",
+  "county": "York Region",
+  "gym_count": 210
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f883a61e-038f-4d51-b23b-41dfcbcd953c",
+  "name": "Mattawa",
+  "county": "Nipissing District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0903bc99-3ab9-4e80-a528-fec659db3f3c",
+  "name": "McDougall",
+  "county": "Parry Sound District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ddd76606-541f-4db1-a486-a21e2094b079",
+  "name": "McKellar",
+  "county": "Parry Sound District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "17eda001-5888-4c95-8ed4-4a13284098ae",
+  "name": "McNab/Braeside",
+  "county": "Renfrew County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6f3677e0-3559-4502-8292-e15ecbb3e869",
+  "name": "Meaford",
+  "county": "Grey County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e2215301-d790-4005-bc71-8ce943755c14",
+  "name": "Merrickville-Wolford",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c796d88f-427e-428d-bd29-365b8f8f83fd",
+  "name": "Middlesex Centre",
+  "county": "Middlesex County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4acc8b42-e77c-434d-8dad-d60a47cdc486",
+  "name": "Middlesex County",
+  "county": "Middlesex County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1fa29ec0-bdc8-43c7-abb9-49c09225308d",
+  "name": "Midland",
+  "county": "Simcoe County",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "adb89873-b447-4c4d-9257-e481ce15335e",
+  "name": "Milton",
+  "county": "Halton Region",
+  "gym_count": 73
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b20f758f-a0c3-4745-a44f-d7c91238e0ee",
+  "name": "Minden Hills",
+  "county": "Haliburton County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f6470434-a5da-44e5-bbbb-bd773957c9c4",
+  "name": "Minto",
+  "county": "Wellington County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2a2995e5-2411-43f5-bfc2-481086e7104a",
+  "name": "Mississauga",
+  "county": "Peel Region",
+  "gym_count": 393
+ },
+ {
+  "province": "ON",
+  "municipality_code": "46833b57-b648-40a2-9c74-639710400117",
+  "name": "Mississippi Mills",
+  "county": "Lanark County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "866aece7-3f9c-4f17-9aa6-2790f0f34d12",
+  "name": "Mono",
+  "county": "Dufferin County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f54df713-41ac-458b-9608-b26cffa12569",
+  "name": "Montague",
+  "county": "Lanark County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0299bab8-dd0c-430b-9db7-4b32fc54885c",
+  "name": "Municipality of Northern Bruce Peninsula",
+  "county": "Bruce County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "403e552f-f9bd-4c64-a4c2-10e6b5e949b5",
+  "name": "New Tecumseth",
+  "county": "Simcoe County",
+  "gym_count": 24
+ },
+ {
+  "province": "ON",
+  "municipality_code": "359a0667-899b-4363-a36c-af828f831fc1",
+  "name": "Newmarket",
+  "county": "York Region",
+  "gym_count": 70
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6b6c1b39-c1e8-40a5-b98c-ee8de9cba543",
+  "name": "Niagara Falls",
+  "county": "Niagara Region",
+  "gym_count": 72
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d92b5b52-42ab-4f72-bfc9-1fa161e6c954",
+  "name": "Niagara-on-the-Lake",
+  "county": "Niagara Region",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "bca620aa-7de6-44d2-9c5f-1eb2543bf7e2",
+  "name": "Norfolk County",
+  "county": "Norfolk County",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8d39c9b3-c80d-413a-9ced-a48559a92679",
+  "name": "North Bay",
+  "county": "Nipissing District",
+  "gym_count": 47
+ },
+ {
+  "province": "ON",
+  "municipality_code": "324c44e4-f168-486b-be26-940c70516aae",
+  "name": "North Dumfries",
+  "county": "Region of Waterloo",
+  "gym_count": 7
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6c439e81-23f8-4bb1-ad40-b1ed189be7e5",
+  "name": "North Dundas",
+  "county": "Stormont, Dundas and Glengarry Counties",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "60642c5b-17fe-42ad-a64c-f1cd25844131",
+  "name": "North Glengarry",
+  "county": "Stormont, Dundas and Glengarry Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "18e02e08-4436-41d6-b14b-bc5a5df76020",
+  "name": "North Grenville",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "63b60725-6ad2-4af0-88fd-524b03e27589",
+  "name": "North Huron",
+  "county": "Huron County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "355174d0-5930-43cf-9938-41e4464d156e",
+  "name": "North Kawartha",
+  "county": "Peterborough County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "90d2bb52-7c47-43c6-bdaf-6ac6fe33d909",
+  "name": "North Middlesex",
+  "county": "Middlesex County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1963b424-e7b8-4309-ac0b-396bf0c15050",
+  "name": "North Perth",
+  "county": "Perth County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f9b16dec-9939-4d75-aa7b-b75d81c88bae",
+  "name": "Northeastern Manitoulin and the Islands",
+  "county": "Manitoulin District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9da72d07-ca55-4bc0-bce1-fb7f49c45b49",
+  "name": "Norwich",
+  "county": "Oxford County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "54ee775b-04b7-4c61-9a04-d771fbc2aace",
+  "name": "Oakville",
+  "county": "Halton Region",
+  "gym_count": 169
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f2fbff72-970c-4e71-a400-b276b818cce0",
+  "name": "Orangeville",
+  "county": "Dufferin County",
+  "gym_count": 45
+ },
+ {
+  "province": "ON",
+  "municipality_code": "bc65d01b-0248-4e47-8094-790c5dfd7a83",
+  "name": "Orillia",
+  "county": "Orillia",
+  "gym_count": 45
+ },
+ {
+  "province": "ON",
+  "municipality_code": "21eb3efe-be70-4925-8f22-3da04971d622",
+  "name": "Oro-Medonte",
+  "county": "Simcoe County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d66dbb89-c68b-474c-9790-bf07bad1f902",
+  "name": "Oshawa",
+  "county": "Durham Region",
+  "gym_count": 79
+ },
+ {
+  "province": "ON",
+  "municipality_code": "965ff4aa-9d7e-4f5f-a734-2fe5b5f24bbd",
+  "name": "Otonabee–South Monaghan",
+  "county": "Peterborough County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0ee1ae4f-6e2f-4522-a7a8-8dd9ae9d3bd3",
+  "name": "Ottawa",
+  "county": "Ottawa",
+  "gym_count": 625
+ },
+ {
+  "province": "ON",
+  "municipality_code": "fea05b80-d1a4-4d13-b8af-9fcbe65b4d20",
+  "name": "Owen Sound",
+  "county": "Grey County",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e7aeee1d-fc44-49e6-8fda-264f3ac491f9",
+  "name": "Parry Sound",
+  "county": "Parry Sound District",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "60b3bfb1-c202-40e4-883a-a49568a28628",
+  "name": "Pelham",
+  "county": "Niagara Region",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b61aa6da-e372-4db7-a300-8eb4c4a2998d",
+  "name": "Pembroke",
+  "county": "Pembroke",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c898734c-03eb-4dd5-b97e-d70735a1ec5f",
+  "name": "Penetanguishene",
+  "county": "Simcoe County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "19ae6a8e-5544-4b55-a180-5111d2417eb2",
+  "name": "Perth",
+  "county": "Lanark County",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "63e2a02f-b483-4706-b4b1-a467f8d7e05e",
+  "name": "Perth East",
+  "county": "Perth County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0ba0df5d-24be-424d-b306-e41f88dca9fa",
+  "name": "Petawawa",
+  "county": "Renfrew County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8a22515c-d1e7-4b2d-9868-54bc31379758",
+  "name": "Peterborough",
+  "county": "Peterborough",
+  "gym_count": 67
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e3932492-32d9-4277-84b8-3619180abf91",
+  "name": "Peterborough County",
+  "county": "Peterborough County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "be1d77ac-1dcd-41cf-b0f2-0734ede6a86f",
+  "name": "Petrolia",
+  "county": "Lambton County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "20c1ab8a-60e1-4c6b-b862-8bf39e38f197",
+  "name": "Pickering",
+  "county": "Durham Region",
+  "gym_count": 68
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8114f64d-8f6d-465d-bb23-f7bfca5ead00",
+  "name": "Plympton-Wyoming",
+  "county": "Lambton County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ccd23f91-0d92-43ec-ab8b-4e91be134bc1",
+  "name": "Point Edward",
+  "county": "Lambton County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e1412461-8e5d-4844-850e-3a5912c55a27",
+  "name": "Port Colborne",
+  "county": "Niagara Region",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b2105302-c539-4dd3-afa8-bd2b7946cb46",
+  "name": "Port Hope",
+  "county": "Northumberland County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d67fc916-c24d-4b4e-b78d-4042a5fc9a68",
+  "name": "Powassan",
+  "county": "Parry Sound District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "34ccfd4f-0068-4b18-8415-cb2065a99c32",
+  "name": "Prescott",
+  "county": "Prescott",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "50959225-54dd-49fd-add7-1079fd36ab10",
+  "name": "Prescott and Russell Counties",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "7ed23229-88ad-481a-86ad-f5319095bbde",
+  "name": "Prince Edward County",
+  "county": "Prince Edward County",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3bdd1cd1-eecb-45aa-aace-15b6508c6774",
+  "name": "Quinte West",
+  "county": "Quinte West",
+  "gym_count": 15
+ },
+ {
+  "province": "ON",
+  "municipality_code": "93d21fbc-6e42-4609-848c-f30933d82f3c",
+  "name": "Rainy River District",
+  "county": "Rainy River District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "56277c34-095d-4e19-8029-f19812dccd1f",
+  "name": "Ramara",
+  "county": "Simcoe County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b8a02cf6-0a2b-42b1-b595-600fa4a60ee3",
+  "name": "Renfrew",
+  "county": "Renfrew County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0a8a26c0-b60a-4ca6-a4c7-7d1d7bfe9b84",
+  "name": "Richmond Hill",
+  "county": "York Region",
+  "gym_count": 106
+ },
+ {
+  "province": "ON",
+  "municipality_code": "33810502-1c8d-4b80-ba47-318bfa2283a3",
+  "name": "Rideau Lakes",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "478d362e-1b8f-4fd1-a02e-2285878cd236",
+  "name": "Russell",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 13
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b7b9c5a8-7f38-4d98-b12e-e7508c7d6be1",
+  "name": "Sables-Spanish Rivers",
+  "county": "Sudbury District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "314cc482-7d6d-4664-9360-386a5328d71f",
+  "name": "Sarnia",
+  "county": "Lambton County",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "47364ab7-022f-4e97-a406-f7aed5e32810",
+  "name": "Saugeen Shores",
+  "county": "Bruce County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2aa956df-68a9-47d7-b87f-ac1a46631de7",
+  "name": "Sault Ste. Marie",
+  "county": "Algoma District",
+  "gym_count": 44
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a99255be-54fc-4623-b56b-578f0a262d95",
+  "name": "Schreiber",
+  "county": "Thunder Bay District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "21f91714-4465-403d-9c20-9abfd7cd5550",
+  "name": "Scugog",
+  "county": "Durham Region",
+  "gym_count": 18
+ },
+ {
+  "province": "ON",
+  "municipality_code": "eb0cf74a-31d5-40b4-96bd-9cfc2a5be86c",
+  "name": "Seguin",
+  "county": "Parry Sound District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e1881043-c928-4899-84ff-7875f7d6c078",
+  "name": "Selwyn",
+  "county": "Peterborough County",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1351c5ea-8c07-4f6b-83f9-9d97567e5dd0",
+  "name": "Severn",
+  "county": "Simcoe County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0cc90746-94ab-4eb4-8be0-fc4d449883a1",
+  "name": "Shelburne",
+  "county": "Dufferin County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "940b9b9d-bc2e-449c-9c24-147f27fd48b7",
+  "name": "Shuniah",
+  "county": "Thunder Bay District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c48fbacd-991d-4ddb-8e02-ec8edcdff7be",
+  "name": "Smiths Falls",
+  "county": "Smiths Falls",
+  "gym_count": 11
+ },
+ {
+  "province": "ON",
+  "municipality_code": "4aff359d-bf85-4b9b-aa86-577367a71576",
+  "name": "Smooth Rock Falls",
+  "county": "Cochrane District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f9f709bf-9e0f-49ab-88d9-080eabd1c137",
+  "name": "South Bruce",
+  "county": "Bruce County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "957c8e92-8553-421f-91a8-44f988f9829f",
+  "name": "South Bruce Peninsula",
+  "county": "Bruce County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "02db6385-ddc5-4d44-9333-4f734d862db9",
+  "name": "South Dundas",
+  "county": "Stormont, Dundas and Glengarry Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f72eacad-dead-4858-b624-2ce54900be03",
+  "name": "South Frontenac",
+  "county": "Frontenac County",
+  "gym_count": 5
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e5929bc2-eabb-45c3-876e-4395ad6f6111",
+  "name": "South Glengarry",
+  "county": "Stormont, Dundas and Glengarry Counties",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "10e71215-ea14-4c18-bfcf-934b6da059b8",
+  "name": "South Huron",
+  "county": "Huron County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "56ab7da9-f261-4b3c-a4e8-b47e76dc7a84",
+  "name": "South River",
+  "county": "Parry Sound District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2e32b572-f99a-4891-b61b-db0beff26fc6",
+  "name": "South Stormont",
+  "county": "Stormont, Dundas and Glengarry Counties",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "1d1cd9a0-db69-42c1-8d05-0616fda82720",
+  "name": "Southgate",
+  "county": "Grey County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "64987f38-4758-42e6-96ea-e8a2df611c25",
+  "name": "Southwest Middlesex",
+  "county": "Middlesex County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "eb208b04-d9b3-4ea9-938d-7fba50fc67b2",
+  "name": "Southwold",
+  "county": "Elgin County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "24e06967-6056-4818-83b0-4c04a79184c2",
+  "name": "Springwater",
+  "county": "Simcoe County",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "3621dfc5-e16a-48de-9907-3d9d0c698755",
+  "name": "St. Catharines",
+  "county": "Niagara Region",
+  "gym_count": 86
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0c851ef0-c88f-4202-a1e4-1e9451572d59",
+  "name": "St. Charles",
+  "county": "Sudbury District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f4cbdee3-73f7-4d7c-b2ed-b5f51c47678f",
+  "name": "St. Clair",
+  "county": "Lambton County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "25506a45-6c40-42fb-89ea-3ad9af6f32d4",
+  "name": "St. Marys",
+  "county": "St. Marys",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e3f6df17-df1e-48b1-8d28-b65802559430",
+  "name": "St. Thomas",
+  "county": "St. Thomas",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d7c18749-e0b9-4fa4-b4b0-99092a8f888f",
+  "name": "Stirling-Rawdon",
+  "county": "Hastings County",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2fc04806-5fc3-482a-bcb6-812d2462392b",
+  "name": "Stone Mills",
+  "county": "Lennox and Addington County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "056008d6-4fcf-4bc4-a1ac-32172b89dcd1",
+  "name": "Stratford",
+  "county": "Stratford",
+  "gym_count": 38
+ },
+ {
+  "province": "ON",
+  "municipality_code": "a8642a69-f691-425f-b97d-32696d187257",
+  "name": "Strathroy-Caradoc",
+  "county": "Middlesex County",
+  "gym_count": 16
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f989c2d2-6834-4b74-bdec-6280b7c24abd",
+  "name": "Strong",
+  "county": "Parry Sound District",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "ef993fac-e69a-4484-b25d-dfc52e3971da",
+  "name": "Sundridge",
+  "county": "Parry Sound District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f6b1c532-5a1d-40c1-9405-e72a3db5f2e3",
+  "name": "Tay",
+  "county": "Simcoe County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "73311451-894e-4b5f-a1e9-172dadc1ff90",
+  "name": "Tecumseh",
+  "county": "Essex County",
+  "gym_count": 25
+ },
+ {
+  "province": "ON",
+  "municipality_code": "37e0da32-0cc1-4a34-8ab6-19d1de9caf74",
+  "name": "Temiskaming Shores",
+  "county": "Timiskaming District",
+  "gym_count": 4
+ },
+ {
+  "province": "ON",
+  "municipality_code": "e207e02e-ea47-4505-9055-dc9fa0dd9a4d",
+  "name": "Terrace Bay",
+  "county": "Thunder Bay District",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d224437d-da8f-45fe-8481-8422d2b579b8",
+  "name": "Thames Centre",
+  "county": "Middlesex County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "6e0ad9b7-af2e-4aba-99d7-ee9330bc3a0c",
+  "name": "The Blue Mountains",
+  "county": "Grey County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d02508fa-fcf5-4cda-b30a-1407677068b8",
+  "name": "The Nation",
+  "county": "Prescott and Russell Counties",
+  "gym_count": 10
+ },
+ {
+  "province": "ON",
+  "municipality_code": "05b79c12-23e1-41e0-a3f0-916f953d7e61",
+  "name": "Thorold",
+  "county": "Niagara Region",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "50cc95d8-dc7a-43e0-8a77-5fa8572c04a2",
+  "name": "Thunder Bay",
+  "county": "Thunder Bay District",
+  "gym_count": 74
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8f7e3ceb-55b3-49d1-a87c-1eca82b98307",
+  "name": "Tillsonburg",
+  "county": "Oxford County",
+  "gym_count": 15
+ },
+ {
+  "province": "ON",
+  "municipality_code": "aae01836-7c7c-4dac-af01-4355e98200df",
+  "name": "Timmins",
+  "county": "Cochrane District",
+  "gym_count": 21
+ },
+ {
+  "province": "ON",
+  "municipality_code": "35253bbb-f3ab-49c6-9300-4c68d906bc02",
+  "name": "Tiny",
+  "county": "Simcoe County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9fc3a6b4-bdda-43dc-a217-1e23d7295b17",
+  "name": "Toronto",
+  "county": "Toronto",
+  "gym_count": 1699
+ },
+ {
+  "province": "ON",
+  "municipality_code": "0b1c30b2-b81f-4e95-8fa1-e210dc268dcd",
+  "name": "Town of Essex",
+  "county": "Essex County",
+  "gym_count": 14
+ },
+ {
+  "province": "ON",
+  "municipality_code": "30e02bed-22ba-42f0-8fd4-9f8827061363",
+  "name": "Trent Hills",
+  "county": "Northumberland County",
+  "gym_count": 9
+ },
+ {
+  "province": "ON",
+  "municipality_code": "93f47253-3b38-42ce-aac0-fdac81fef826",
+  "name": "Trent Lakes",
+  "county": "Peterborough County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "64722b51-73db-43dd-9b89-9464e0390e90",
+  "name": "Tweed",
+  "county": "Hastings County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c91226cb-e4e9-4bbf-83e2-50afb9803cbd",
+  "name": "Tyendinaga",
+  "county": "Hastings County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "b2261e82-221c-4162-ab68-efc3072472a6",
+  "name": "Uxbridge",
+  "county": "Durham Region",
+  "gym_count": 17
+ },
+ {
+  "province": "ON",
+  "municipality_code": "46a80ff8-aa91-4205-a83a-34a49e29d077",
+  "name": "Vaughan",
+  "county": "York Region",
+  "gym_count": 254
+ },
+ {
+  "province": "ON",
+  "municipality_code": "91a888b0-ac8f-4155-8271-0d4d4667d983",
+  "name": "Wainfleet",
+  "county": "Niagara Region",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "874fd1a7-b02b-4159-abc1-6d3f314be521",
+  "name": "Warwick",
+  "county": "Lambton County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f3bc84ae-aeba-4b76-b9aa-fe48b7271b5c",
+  "name": "Wasaga Beach",
+  "county": "Simcoe County",
+  "gym_count": 12
+ },
+ {
+  "province": "ON",
+  "municipality_code": "905748fc-06e1-491f-8112-8a0ce4e0035d",
+  "name": "Waterloo",
+  "county": "Region of Waterloo",
+  "gym_count": 83
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cb769ac9-12a7-4bab-9d1b-9c719c601e6b",
+  "name": "Welland",
+  "county": "Niagara Region",
+  "gym_count": 28
+ },
+ {
+  "province": "ON",
+  "municipality_code": "23d2de73-dd97-4e8d-a367-6ec7fb3c37ec",
+  "name": "Wellesley",
+  "county": "Region of Waterloo",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "5453df9f-8c5c-4e70-abc7-d64bb99a69ac",
+  "name": "Wellington North",
+  "county": "Wellington County",
+  "gym_count": 6
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c1d1a2f9-cc6e-4d3d-8262-7b0c503ea7a0",
+  "name": "West Elgin",
+  "county": "Elgin County",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "2ecbb15b-5c8f-44a8-8e13-d59c86a4f135",
+  "name": "West Grey",
+  "county": "Grey County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "cc467222-51d8-40e9-acd9-f2616008bbe7",
+  "name": "West Lincoln",
+  "county": "Niagara Region",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "735d6e01-5c32-491e-932f-55e948af5dd4",
+  "name": "West Nipissing",
+  "county": "Nipissing District",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "15a8e3c9-4aa4-433a-905a-6591363ccd28",
+  "name": "West Perth",
+  "county": "Perth County",
+  "gym_count": 2
+ },
+ {
+  "province": "ON",
+  "municipality_code": "c0415291-c9a9-4d95-a988-5a0bf3970ec5",
+  "name": "Westport",
+  "county": "Leeds and Grenville Counties",
+  "gym_count": 1
+ },
+ {
+  "province": "ON",
+  "municipality_code": "f0e0864c-0e67-4a97-9833-4f3bb5c83971",
+  "name": "Whitby",
+  "county": "Durham Region",
+  "gym_count": 89
+ },
+ {
+  "province": "ON",
+  "municipality_code": "77073af3-65a1-4fa8-992d-1d190d01267e",
+  "name": "Whitchurch-Stouffville",
+  "county": "York Region",
+  "gym_count": 23
+ },
+ {
+  "province": "ON",
+  "municipality_code": "9d989b84-a5c7-4e4b-b874-0cabf1459fbf",
+  "name": "Whitewater Region",
+  "county": "Renfrew County",
+  "gym_count": 3
+ },
+ {
+  "province": "ON",
+  "municipality_code": "05ac5b96-136a-48ff-9ead-9b434958f4ff",
+  "name": "Wilmot",
+  "county": "Region of Waterloo",
+  "gym_count": 8
+ },
+ {
+  "province": "ON",
+  "municipality_code": "95d04072-f8ae-46ea-a378-c175cd0d070b",
+  "name": "Windsor",
+  "county": "Windsor",
+  "gym_count": 134
+ },
+ {
+  "province": "ON",
+  "municipality_code": "8c965e04-88f6-4721-ac2d-2a3e9751e37c",
+  "name": "Woodstock",
+  "county": "Oxford County",
+  "gym_count": 26
+ },
+ {
+  "province": "ON",
+  "municipality_code": "57b95c6d-df9a-4b03-93ea-6526cf42df85",
+  "name": "Woolwich",
+  "county": "Region of Waterloo",
+  "gym_count": 19
+ },
+ {
+  "province": "ON",
+  "municipality_code": "d9145ed6-35ef-44a3-9e50-512be59aecf0",
+  "name": "Zorra",
+  "county": "Oxford County",
+  "gym_count": 1
+ }
+]

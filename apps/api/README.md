@@ -38,7 +38,13 @@ Enable email/password signup and **Confirm email** in Supabase. Use `supabase/te
 
 Create an account, enter the emailed code, then sign in with the password. Signup and verification responses carry no provider tokens. Successful signup uses a generic response so the app does not disclose whether the address already has an account. The API applies its process-wide sign-in rate limit to signup and code verification too. Profile onboarding still enforces the adult date-of-birth check before discovery approval.
 
-The browser keeps sessions in one server process. Restarting it signs members out, and expiry requires signing in again. A hosted deployment needs durable session storage, login throttling across instances, and verification against real Supabase sessions. Password recovery, photo uploads and approval, staff tooling, and real directory import remain pending. Discovery uses initials until photo delivery is implemented.
+## Enable password recovery in development
+
+Use `supabase/templates/reset-password.html` as the Reset password email template. It contains the six-digit code expected by the browser. Set `SPOTME_RECOVERY_ENABLED=true` and restart the API. The sign-in page then shows **Forgot your password?** and **Reset your password**. [Supabase password recovery](https://supabase.com/docs/reference/javascript/auth-resetpasswordforemail)
+
+Requesting a code always returns the same response, whether or not the address has an account. Resetting verifies the code, sets the new password, then signs the account out of every device through a global logout. Access tokens already issued stay valid until they expire (at most one hour), and other API processes keep their cookies until then. Recovery shares the sign-in rate limit.
+
+The browser keeps sessions in one server process. Restarting it signs members out, and expiry requires signing in again. A hosted deployment needs durable session storage, login throttling across instances, and verification against real Supabase sessions. Photo uploads and approval, staff tooling, and real directory import remain pending. Discovery uses initials until photo delivery is implemented.
 
 ## Desktop and Android Premium
 
